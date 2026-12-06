@@ -1,0 +1,137 @@
+
+/* Загальні налаштування */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #080d1d;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Основний контейнер */
+.site-container {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Шапка сайту */
+#header {
+    height: 85px;
+    background-color: #071027;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+/* Логотип */
+.logo {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 38px;
+}
+
+/* Навігація */
+.navigation {
+    display: flex;
+    gap: 38px;
+}
+
+.navigation a {
+    color: #e2e5ee;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+/* Ефект наведення */
+.navigation a:hover {
+    color: #829bc7;
+}
+
+/* Круглий значок */
+.profile {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #303b50;
+    color: #b9c2d1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+/* Головна частина */
+main {
+    flex: 1;
+    min-height: 480px;
+    background: radial-gradient(
+        ellipse at center,
+        #07152d 0%,
+        #02091e 55%,
+        #00051a 100%
+    );
+    display: flex;
+    align-items: center;
+}
+
+/* Блок із текстом */
+.hero {
+    margin-left: 25%;
+    margin-top: -5px;
+}
+
+.hero h1 {
+    color: #f5f5fa;
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 3px;
+}
+
+.hero p {
+    color: #a8bedf;
+    font-size: 16px;
+    margin-bottom: 17px;
+}
+
+/* Кнопка */
+.main-button {
+    display: inline-block;
+    padding: 14px 17px;
+    background-color: #182338;
+    color: #e6e9f0;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 13px;
+    transition: background-color 0.3s;
+}
+
+.main-button:hover {
+    background-color: #293a56;
+}
+
+/* Нижня панель */
+footer {
+    height: 40px;
+    background-color: #151e32;
+    color: #c0c5d0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    font-size: 12px;
+}
